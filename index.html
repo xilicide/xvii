@@ -1,0 +1,139 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XVII — сайты и Telegram-боты</title>
+  <meta name="description" content="Сайты и Telegram-боты. Два примера работ.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <header class="topbar">
+    <a class="mark" href="#top" aria-label="Наверх">↗</a>
+    <nav class="topnav" id="topnav">
+      <a href="#about">1 / ОБО МНЕ</a>
+      <a href="#projects">2 / ПРОЕКТЫ</a>
+      <a href="#faq">3 / FAQ</a>
+      <a href="#contacts">4 / КОНТАКТЫ</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Меню">≡</button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero__left">
+        <div class="mono">1 / ПРИВЕТ</div>
+        <h1>Сайты и<br>Telegram-боты.</h1>
+        <p class="lead">
+          Меня зовут XVII. Делаю сайты и ботов — от первой строчки кода до того,
+          как всё работает в сети. Ниже два примера.
+        </p>
+        <div class="pill-row">
+          <a class="pill pill--dark" href="#projects">ПРОЕКТЫ</a>
+          <a class="pill pill--line" href="#contacts">НАПИСАТЬ</a>
+        </div>
+        <div class="hero__meta mono">
+          <span>2 ПРОЕКТА</span>
+          <span>САЙТЫ И БОТЫ</span>
+          <span>БОТ 24/7</span>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="canvas-box">
+          <canvas id="spiral"></canvas>
+          <span class="canvas-tag mono">XVII / САЙТЫ И БОТЫ</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker mono">
+      HTML · CSS · JAVASCRIPT · PYTHON · TELEGRAM BOT API · CLOUDFLARE WORKERS · KV · АДАПТИВ ·
+      HTML · CSS · JAVASCRIPT · PYTHON · TELEGRAM BOT API · CLOUDFLARE WORKERS · KV · АДАПТИВ ·
+    </div>
+
+    <section class="block" id="about">
+      <div class="mono block__label">1 / ОБО МНЕ</div>
+      <div class="about-grid">
+        <div class="paper reveal">
+          <span class="paper__meta mono">КОРОТКО</span>
+          <h2>Меня зовут XVII.</h2>
+          <p>Начал с Telegram-бота для паролей — запустил его, и он до сих пор работает. Потом взялся за сайты. Этот, кстати, тоже мой.</p>
+        </div>
+        <div class="darkcard reveal">
+          <span class="mono">ИНСТРУМЕНТЫ</span>
+          <div class="chips">
+            <span>HTML</span><span>CSS</span><span>JS</span><span>Python</span>
+            <span>Telegram API</span><span>Workers</span><span>KV</span>
+          </div>
+          <p class="darkcard__note mono">HTML, CSS И JS ВМЕСТО ТЯЖЁЛЫХ БИБЛИОТЕК, ЕСЛИ ИХ ХВАТАЕТ.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="projects">
+      <div class="mono block__label">2 / ПРОЕКТЫ</div>
+      <h2 class="headline">Что я<br>сделал.</h2>
+      <div class="timeline">
+        <article class="paper reveal">
+          <div class="paper__top mono"><span>ПРОЕКТ 1</span><span>ГОТОВ</span></div>
+          <h3>Генератор паролей — Telegram-бот</h3>
+          <p>Жмёшь кнопку — бот присылает пароль. Можно задать длину, добавить своё слово и проверить, насколько пароль стойкий. Настройки запоминаются, так что бот не спрашивает одно и то же каждый раз.</p>
+          <div class="tags mono">PYTHON · JS · WORKERS · KV</div>
+          <div class="pill-row">
+            <a class="pill pill--dark" href="https://t.me/passwopassbot" target="_blank" rel="noopener">ОТКРЫТЬ БОТА</a>
+          </div>
+        </article>
+
+        <article class="paper reveal">
+          <div class="paper__top mono"><span>ПРОЕКТ 2</span><span>ГОТОВ</span></div>
+          <h3>Лендинг-портфолио</h3>
+          <p>Сайт, на котором ты сейчас. Собрал его на чистом HTML, CSS и JS: адаптивная вёрстка, мобильное меню и типографская спираль вместо картинок.</p>
+          <div class="tags mono">HTML · CSS · JS · АДАПТИВ</div>
+          <div class="pill-row">
+            <a class="pill pill--dark" href="#top">ПОСМОТРЕТЬ</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block dark-block" id="faq">
+      <div class="mono block__label">3 / FAQ</div>
+      <h2 class="headline">Вопросы.</h2>
+      <div class="faq">
+        <details class="faq__row reveal"><summary>Сколько стоит?</summary><p>Лендинг — от 3 000 ₽, сайт-визитка — от 5 000 ₽, Telegram-бот — от 5 000 ₽.</p></details>
+        <details class="faq__row reveal"><summary>Как быстро?</summary><p>Лендинг — 2–3 дня, бот — 3–5 дней. Срок зависит от объёма правок.</p></details>
+        <details class="faq__row reveal"><summary>Работает на телефоне?</summary><p>Да. Сайты подстраиваются под телефон, бот работает в Telegram.</p></details>
+        <details class="faq__row reveal"><summary>Что нужно от тебя?</summary><p>Тексты и картинки. Если их нет — помогу с ними.</p></details>
+        <details class="faq__row reveal"><summary>Можно ли менять потом?</summary><p>Да. После сдачи вношу правки и покажу, как менять тексты самому.</p></details>
+      </div>
+    </section>
+
+    <section class="split" id="contacts">
+      <div class="split__cream">
+        <div class="mono">4 / КОНТАКТЫ</div>
+        <h2 class="headline">Напиши.</h2>
+        <p>Расскажи, что за задача. Отвечу, назову срок и цену — без долгих переписок.</p>
+        <div class="pill-row">
+          <a class="pill pill--dark" href="https://t.me/XVIIgoddd" target="_blank" rel="noopener">TELEGRAM</a>
+          <a class="pill pill--line" href="mailto:XVIIgod677@gmail.com">EMAIL</a>
+          <button class="pill pill--line" id="copyTg" data-copy="XVIIgoddd">СКОПИРОВАТЬ TG</button>
+        </div>
+      </div>
+      <div class="split__dark">
+        <canvas id="spiral2"></canvas>
+        <span class="mono split__note">XVII / КОНТАКТЫ</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>XVII.DEV</span>
+    <span>2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
